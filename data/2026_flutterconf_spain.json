@@ -1,0 +1,122 @@
+[
+  {
+    "conference_name": "FlutterConf Spain 2026",
+    "talk_author": "Ivanna Kaceviča",
+    "talk_title": "From Uncertainty to Opportunity - Building Your Future with Flutter",
+    "full_abstract": "In a world where artificial intelligence rapidly reshapes the job market, many students wonder: what skills will matter tomorrow? Choosing the right tools is a strategic decision. This keynote explores why Flutter stands out as a powerful option for its combination of stability, versatility, and future relevance.",
+    "date": "2026-05-08 09:45",
+    "duration": "30 min",
+    "type": "Keynote",
+    "tags": "Career, AI, Flutter",
+    "room": "Google Safety Engineering Center Málaga",
+    "source": "https://flutterconfesp.web.app/"
+  },
+  {
+    "conference_name": "FlutterConf Spain 2026",
+    "talk_author": "Marcos Sevilla",
+    "talk_title": "De Flutter a Dart Frog: Introducción al backend con Dart",
+    "full_abstract": "Explore how to bring your Dart and Flutter knowledge to the backend world. This introductory talk will guide you through the first steps with Dart Frog, learning how to build robust APIs and handle requests to build scalable services.",
+    "date": "2026-05-08 10:15",
+    "duration": "30 min",
+    "type": "Talk",
+    "tags": "Backend, Dart Frog",
+    "room": "Google Safety Engineering Center Málaga",
+    "source": "https://flutterconfesp.web.app/"
+  },
+  {
+    "conference_name": "FlutterConf Spain 2026",
+    "talk_author": "Juan Delgado",
+    "talk_title": "GenUI, dejando la experiencia de usuario en manos de una LLM",
+    "full_abstract": "Current LLMs and models are powerful enough to generate interfaces on the fly based on each person's context. This talk explores the benefits of every user being able to receive a personalized interface and discusses the challenges this poses across technology, product, design, usability, accessibility, and legal aspects.",
+    "date": "2026-05-08 10:45",
+    "duration": "30 min",
+    "type": "Talk",
+    "tags": "AI, LLM, UI/UX",
+    "room": "Google Safety Engineering Center Málaga",
+    "source": "https://flutterconfesp.web.app/"
+  },
+  {
+    "conference_name": "FlutterConf Spain 2026",
+    "talk_author": "Alfredo Bautista",
+    "talk_title": "Taller - Live Coding Apps agénticas",
+    "full_abstract": "Practical live coding session building applications based on agents and intelligent automation.",
+    "date": "2026-05-08 11:45",
+    "duration": "60 min",
+    "type": "Workshop",
+    "tags": "AI, Agents, Live Coding",
+    "room": "Google Safety Engineering Center Málaga",
+    "source": "https://flutterconfesp.web.app/"
+  },
+  {
+    "conference_name": "FlutterConf Spain 2026",
+    "talk_author": "Daco Harkes",
+    "talk_title": "Tree shake everything!",
+    "full_abstract": "Flutter is famous for its aggressive tree-shaking, but why stop there? Imagine an app where every byte is strictly necessary, from code and images to translations. In this session we will explore the power of Link Hooks and the @RecordUse experiment to tree-shake native binaries based on the code actually used.",
+    "date": "2026-05-08 15:45",
+    "duration": "30 min",
+    "type": "Keynote",
+    "tags": "Performance, Internals, Tree-shaking",
+    "room": "Google Safety Engineering Center Málaga",
+    "source": "https://flutterconfesp.web.app/"
+  },
+  {
+    "conference_name": "FlutterConf Spain 2026",
+    "talk_author": "Wiktoria Grochowalska",
+    "talk_title": "A Tale of Two Tests: Flutter A/B Experiments at Different Scales",
+    "full_abstract": "A/B testing is often associated with complex analytics. In practice, Flutter teams operate at vastly different scales. This talk compares an A/B test implemented in two environments: a small team using Firebase Remote Config vs a large-scale product supported by dashboards and statistical models.",
+    "date": "2026-05-08 16:15",
+    "duration": "30 min",
+    "type": "Talk",
+    "tags": "Testing, A/B Testing, Analytics",
+    "room": "Google Safety Engineering Center Málaga",
+    "source": "https://flutterconfesp.web.app/"
+  },
+  {
+    "conference_name": "FlutterConf Spain 2026",
+    "talk_author": "Victor Carreras",
+    "talk_title": "Generative SDUI: Orchestrating Dynamic Interfaces with Flutter, Serverpod, and Gemini",
+    "full_abstract": "What if your application was built in real-time according to the needs of each user? In this session, we will explore how to combine Server-Driven UI (SDUI) with Generative AI using Flutter, Serverpod, and Gemini to create truly adaptive and intelligent experiences.",
+    "date": "2026-05-08 16:45",
+    "duration": "30 min",
+    "type": "Talk",
+    "tags": "SDUI, AI, Gemini, Serverpod",
+    "room": "Google Safety Engineering Center Málaga",
+    "source": "https://flutterconfesp.web.app/"
+  },
+  {
+    "conference_name": "FlutterConf Spain 2026",
+    "talk_author": "Lukas Josefiak",
+    "talk_title": "Teaching coding agents to judge UI",
+    "full_abstract": "AI agents generate Flutter code fast, but struggle to judge whether it's actually good. Human reviewers do not have the time to check every code line and every pixel across all the different use cases (themes, device sizes, locales, text scale factors, etc.). In this talk I'll show how Flutter's Widget and Semantics trees, paired with Widgetbook v4, let agents self-correct in two loops before a human easily reviews the PR.",
+    "date": "2026-05-08 18:00",
+    "duration": "30 min",
+    "type": "Talk",
+    "tags": "AI, Testing, Widgetbook",
+    "room": "Google Safety Engineering Center Málaga",
+    "source": "https://flutterconfesp.web.app/"
+  },
+  {
+    "conference_name": "FlutterConf Spain 2026",
+    "talk_author": "Ahmed Hamdan",
+    "talk_title": "Multi-Radio Flutter: Architecting Apps with UWB, BLE, and Beyond",
+    "full_abstract": "Have you ever wondered how Flutter could handle multiple wireless technologies like UWB and BLE? We will dive into multi-radio applications to tackle real-world scenarios, discuss architectural patterns to maintain code, and examine performance considerations.",
+    "date": "2026-05-08 18:30",
+    "duration": "30 min",
+    "type": "Talk",
+    "tags": "Connectivity, BLE, UWB, Architecture",
+    "room": "Google Safety Engineering Center Málaga",
+    "source": "https://flutterconfesp.web.app/"
+  },
+  {
+    "conference_name": "FlutterConf Spain 2026",
+    "talk_author": "Sasha Denisov",
+    "talk_title": "Evolution of flutter_gemma: From a Simple Wrapper to a Cross-Platform AI Engine",
+    "full_abstract": "flutter_gemma started as a simple MediaPipe wrapper. Today it is a complete on-device AI platform across 6 platforms. We will analyze key engineering decisions, the use of the Strategy pattern, and dive deep into on-device RAG: building a cross-platform SQLite VectorStore.",
+    "date": "2026-05-08 19:00",
+    "duration": "30 min",
+    "type": "Talk",
+    "tags": "AI, Gemma, On-device, RAG",
+    "room": "Google Safety Engineering Center Málaga",
+    "source": "https://flutterconfesp.web.app/"
+  }
+]
