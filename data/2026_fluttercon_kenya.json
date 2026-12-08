@@ -1,0 +1,112 @@
+[
+  {
+    "conference_name": "FlutterCon Kenya 2026",
+    "talk_author": "Brian Mukwambo",
+    "talk_title": "Beyond const: Production-Grade Performance Profiling & Impeller Optimization in Flutter",
+    "full_abstract": "Most Flutter performance advice stops at basic surface-level tips; like adding `const` constructors or minimizing `setState` calls. However, in complex production applications, severe performance bottlenecks usually stem from low-level issues: shader compilation jank, unmanaged image caching, heavy garbage collection spikes, and inefficient widget tree rebuilds under load.\r\n\r\nThis session cuts through surface-level advice to explore the internals of Flutter’s rendering pipeline and engine architecture. We will dissect how Impeller changes rendering execution, examine real-world CPU and GPU flame graphs, identify subtle memory leaks, and showcase actionable profiling strategies using Flutter DevTools. Attendees will leave with practical architectural patterns to systematically benchmark, profile, and guarantee 60/120 FPS performance across budget Android hardware and high-end iOS devices.\r\n\r\nKey Takeaways & Learning Points:\r\n1. Impeller vs. Skia Deep Dive: Understanding Impeller's rendering pipeline and pre-compiled shaders to eliminate dropped frames.\r\n2. Mastery of Flutter DevTools: Practical techniques for interpreting CPU profiles, memory allocation traces, and raster thread bottlenecks.\r\n3. Memory & Asset Optimization: Architectural patterns for managing large image caches, reducing GC churn, and preventing memory leaks.\r\n4. CI/CD Performance Gateways: Setting up automated performance regression benchmarking in CI/CD pipelines to catch frame drops before production.\r\n\r\nExperience Level: Intermediate to Advanced (tested on production applications deployed across diverse device specs).\r\nPrevious Presentation History: New session created specifically for FlutterCon Kenya 2026.\r\n\r\nKeywords: Flutter Performance, Impeller, DevTools, Memory Optimization, Profiling, Raster Thread, Benchmarking, Mobile Engineering",
+    "date": "2026-11-05 11:10 – 11:50",
+    "duration": "40 min",
+    "type": "Session",
+    "tags": "Intermediate, Perfomance",
+    "room": "fluttercon"
+  },
+  {
+    "conference_name": "FlutterCon Kenya 2026",
+    "talk_author": "Sebastine Odeh",
+    "talk_title": "The Agentic Shift: Building Zero-Code Flutter Integration Tests with Gherkin and Marionette",
+    "full_abstract": "Traditional Flutter integration testing often involves writing and maintaining large amounts of test code that can become brittle as applications evolve. As AI agents become more capable, a new approach is emerging, one where developers describe expected behaviour in natural language and intelligent agents execute and validate those scenarios automatically.\r\n\r\nIn this session, we'll explore how to build agentic integration testing workflows for Flutter applications by combining Gherkin(BDD) with the Marionette Model Context Protocol (MCP). You'll learn how to configure the Gherkin skill which utilises the Marionette MCP, enable AI agents to understand and execute Gherkin scenarios on real devices, and validate application state without writing conventional integration test code.\r\n\r\nBeyond demonstrating the workflow, we'll look at how teams can create reusable, codebase-specific skills that encapsulate common application behaviours, making AI-driven testing faster, more reliable, and easier to adopt across projects.\r\n\r\nWhether you're looking to reduce the maintenance burden of traditional integration tests or explore the next generation of AI-assisted developer workflows, this session provides practical techniques you can apply immediately.\r\n\r\nLearning Objectives\r\n\r\n- Learn how to install, configure, and use the Marionette MCP with AI agents for Flutter development.\r\n- Discover how Gherkin scenarios can drive fully agentic integration tests on real devices.\r\n- Build reusable, codebase-specific skills that streamline testing and automate common engineering workflows.\r\n\r\nKey Takeaways\r\n\r\n- Build and run a zero-code, AI-powered Flutter integration testing pipeline.\r\n- Design reusable agent skills that automate repetitive testing workflows.\r\n- Understand how MCP-enabled agents can improve the speed, reliability, and maintainability of Flutter integration testing.",
+    "date": "2026-11-05 14:20 – 15:10",
+    "duration": "50 min",
+    "type": "Session",
+    "tags": "Intermediate, Testing",
+    "room": "fluttercon"
+  },
+  {
+    "conference_name": "FlutterCon Kenya 2026",
+    "talk_author": "Siro Devs",
+    "talk_title": "Rewriting My Flutter App to Native Android: A Side-by-Side Architecture Breakdown",
+    "full_abstract": "I rewrote a Flutter app to native Android with Kotlin and Jetpack Compose — same features, same Supabase backend, completely different architecture. Here in the real code we address what got simpler, what got harder, and the build-time cost nobody warns you about.\r\n\r\nFlutter got my app to market fast on two platforms with one codebase. But after maintaining it for a while, I rewrote it — screen by screen, package by package — into native Android with Kotlin and Jetpack Compose. Not a plugin sunset, a full rewrite.\r\n\r\nThis talk is a practical, code-level comparison of both codebases side by side: same app, same offline dataset, same Supabase backend, two completely different architectures. I'll walk through:\r\n\r\n- Dependencies as a map of the architecture\r\n- Dependency injection\r\n- State management\r\n- Concurrency\r\n- Navigation and theming\r\n- What native actually bought me\r\n- The trade-off nobody mentions\r\n\r\nThis isn't a \"Flutter bad, native good\" talk. It's a grounded look at what changes — for better and worse — when you move the same product across two very different architectures, from someone who actually did the rewrite rather than theorized about it.",
+    "date": "2026-11-05 15:20 – 16:30",
+    "duration": "70 min",
+    "type": "Workshop",
+    "tags": "Intermediate, Libraries",
+    "room": "fluttercon"
+  },
+  {
+    "conference_name": "FlutterCon Kenya 2026",
+    "talk_author": "Jerome Jumah",
+    "talk_title": "Real-Time Collaboration: Mastering WebRTC & Screen Sharing in Flutter",
+    "full_abstract": "Integrating real-time communication into a mobile application can feel like navigating a minefield of latency issues, signaling servers, and complex peer-to-peer connections. In this session, we will demystify WebRTC within the Flutter ecosystem. Moving beyond simple chat apps, we will dive into the architecture required to build robust VoIP features and seamless screen-sharing capabilities. Using real-world examples, we’ll break down how to establish peer connections, handle video/audio tracks, and broadcast screens efficiently across devices.\r\n\r\nKey Takeaways & Learning Points:\r\nBy the end of this session, attendees will learn:\r\n\r\nThe WebRTC Lifecycle in Flutter: A clear understanding of Signaling, ICE Candidates, and Peer Connections.\r\n\r\nImplementing Screen Sharing: Step-by-step techniques for capturing and transmitting screen data using flutter_webrtc.\r\n\r\nState Management for Real-Time Media: How to cleanly manage the complex state of active calls, camera toggles, and screen casting without UI stutter.\r\n\r\nProduction Pitfalls: Common challenges with NAT traversal (STUN/TURN servers) and how to ensure reliable connections in poor network conditions.\r\n\r\nMy Experience with this Topic:\r\nI am a Mobile & Software Engineer and Team Lead who actively architects and deploys cross-platform applications. My experience with this topic comes from hands-on, production-level development, specifically building robust VoIP and SIP applications for enterprise use.\r\n\r\nHave you given this talk before?\r\nNo, this will be a premier talk specifically tailored for the Fluttercon Kenya audience.",
+    "date": "2026-11-05 16:40 – 17:20",
+    "duration": "40 min",
+    "type": "Session",
+    "tags": "Advanced, Libraries",
+    "room": "fluttercon"
+  },
+  {
+    "conference_name": "FlutterCon Kenya 2026",
+    "talk_author": "Jamiu Okanlawon",
+    "talk_title": "Offline-First, Cloud-Smart: Hybrid AI in Flutter",
+    "full_abstract": "When you add AI to your app, every request has to run somewhere: on a server in the cloud, or on the user's phone. Cloud models are powerful, but you pay for every request and they need a network connection. On-device models are private, free to run, and work offline, but they are small and limited. Neither one is the right choice for everything. The better approach is to decide per request. That decision is just Dart code, and this session shows you how to write it.\r\n\r\nFirst, we'll look at what should drive the decision, using simple examples. A request with personal data should stay on the phone. A complex planning question needs a bigger cloud model. A basic lookup can be answered locally for free. And when there is no network, the on-device model is the only option. Then we'll write the routing code in Dart, step by step. We start with a simple if/else that picks a model. Next, we use a tiny local model to classify each request and route it. Finally, we build a small fallback service, so the feature keeps working when the network or a provider fails. The examples use Genkit, with Gemma on the device and Gemini in the cloud.\r\n\r\nWe'll finish with what it takes to ship this: what small models can and cannot do today, how to test routing logic, and how to get a large model file onto users' phones.\r\n\r\nKey takeaways:\r\n\r\n- How to decide, for each request, whether it should run on-device or in the cloud\r\n- The four signals behind that decision: privacy, connectivity, cost, and capability\r\n- Dart code for three levels of routing, from a simple if/else to a fallback service\r\n- What shipping an on-device model involves: model download, cold start, memory limits\r\n\r\nFor Flutter and Dart developers at any level. No AI experience needed. The ideas apply to any platform.",
+    "date": "2026-11-05 17:30 – 18:10",
+    "duration": "40 min",
+    "type": "Session",
+    "tags": "Beginner, Libraries",
+    "room": "fluttercon"
+  },
+  {
+    "conference_name": "FlutterCon Kenya 2026",
+    "talk_author": "Collins Munene",
+    "talk_title": "Beyond Skia: Deep-Dive GPU Scheduling and Profiling with Impeller on Android 10+",
+    "full_abstract": "With Flutter’s definitive transition to the Impeller rendering engine, the ecosystem has achieved a predictable, ahead-of-time (AOT) shader-compiled execution model. However, hitting a rock-solid, fluid 120fps on modern high-refresh-rate Android devices requires  engineers to shift how they diagnose, isolate, and fix rendering bottlenecks.\r\n\r\nThis session bypasses high-level UI paradigms to dissect exactly how Impeller interacts with the modern Vulkan graphics API on Android 10+ (API 29+). We will dive into how Impeller schedules GPU pipelines, uses modern tessellation to break vector paths into fast-rendering triangles, and manages explicit command buffers to prevent frame drops under heavy stress loads.\r\n\r\nwe will intentionally thrash a real-time graphics canvas and step through deep-dive profiling. \r\n\r\nAttendees will learn how to parse advanced Flutter DevTools Timeline traces, interpret Android Systrace/Perfetto metrics, and engineer surgical UI optimizations—such as precise repaint boundary isolation and layer complexity reduction—to confidently ship enterprise-grade mobile experiences.\r\n\r\nKey Takeaways:\r\n- Demystifying the Engine: Understand the architectural differences between Skia’s JIT shader compilation and Impeller’s AOT pipeline mechanics on Vulkan.\r\n- Low-Level Profiling: Master advanced Flutter DevTools and Android Systrace to read frame-budget allocations (~4ms UI / ~4ms Raster thread).\r\n- Taming Custom Painters: Learn code patterns that maximize Impeller's pre-compiled rendering pathways, avoiding expensive canvas operations like saveLayer().",
+    "date": "2026-11-06 11:10 – 11:50",
+    "duration": "40 min",
+    "type": "Session",
+    "tags": "Advanced, Perfomance",
+    "room": "fluttercon"
+  },
+  {
+    "conference_name": "FlutterCon Kenya 2026",
+    "talk_author": "Mrinal Jain",
+    "talk_title": "Shaping the Impossible: Production-Ready CustomPainter Techniques",
+    "full_abstract": "When we start with Flutter, widgets feel like magic. They cover most of our use cases—until one day the design team comes up with something that just doesn’t fit inside the widget box. That’s when CustomPainter enters the picture.\r\n\r\nIn this talk, I’ll share how CustomPainter gives you complete control over the canvas and allows you to create visuals that are simply not possible with standard widgets. I’ll walk you through how I used it in a real production feature—from drawing and manipulating paths to converting an SVG into custom path data. Along the way, we’ll also touch on some simple vector concepts that make life easier when working with shapes and curves.\r\n\r\nThe goal is not just to show cool graphics, but to teach you how to structure your drawing logic, how to keep performance in mind, and how to break down a complex idea into smaller, manageable pieces. By the end, you’ll feel confident about picking up CustomPainter the next time your app’s design demands something unique.\r\n\r\nI’ll also walk through my experience of implementing CustomPainter in the AMEX Lounge app, where we had to design premium card visuals and dynamic graphics that demanded pixel-perfect accuracy. From breaking down complex drawings into smaller reusable parts, to ensuring smooth performance on high-density screens, you’ll learn what it really takes to use CustomPainter effectively in production.\r\n\r\nThis session is not just about code—it’s about building confidence to pick up CustomPainter when your design vision doesn’t fit inside a widget box.\r\n\r\nKey Takeaways\r\n\r\n- Clear understanding of how CustomPainter works and when it makes sense to use it.\r\n- Step-by-step process of turning SVG paths into Flutter-friendly drawings.\r\n- Easy-to-grasp vector basics that you can apply in your own code.\r\n- Practical tips on breaking complex drawings into smaller, testable parts.\r\n- Ideas and inspiration to go beyond widgets and build interfaces that stand out.",
+    "date": "2026-11-06 14:20 – 15:00",
+    "duration": "40 min",
+    "type": "Session",
+    "tags": "Intermediate, Perfomance",
+    "room": "fluttercon"
+  },
+  {
+    "conference_name": "FlutterCon Kenya 2026",
+    "talk_author": "Paul Mburu, Titus Kariuki",
+    "talk_title": "Beyond the API Call: On-Device AI in Flutter with LiteRT and Offline-First Architecture",
+    "full_abstract": "Standard Flutter AI tutorials typically follow a predictable formula: capture a photo, transmit it to a remote API, and present the output. While this architecture operates smoothly under ideal conditions, it fails during API outages, over slow 2G connections, or when developing for agricultural environments where cloud dependence becomes a fundamental product risk rather than just a poor user experience.\r\n\r\nThis session introduces an alternative architecture by demonstrating how to build a Flutter application that runs a crop disease classifier locally on the device. Powered by the flutter_litert plugin, the app utilises LiteRT - Google’s on-device AI runtime, formerly known as TensorFlow Lite. It stores recent predictions in Hive for offline access and relies on connectivity_plus to automatically detect network changes, transitioning seamlessly to a FastAPI backend when connectivity is available without any user-visible interruption.\r\n\r\nWe will cover the end-to-end pipeline: exporting a PyTorch model for on-device inference, writing the preprocessing pipeline in Dart that matches the Python training pipeline exactly (a mismatch here silently ruins accuracy, and we will look at what that failure actually looks like), integrating the LiteRT interpreter with correct tensor shape and normalisation handling, and building a prediction service that abstracts over on-device and backend inference so the UI never knows which one it is using.\r\n\r\nAdditionally, we will examine the integration seam for a RAG-driven chat functionality following disease identification. Rather than building the actual RAG pipeline live on stage, our focus will centre on the architectural contract between the Flutter client and the remote system, demonstrating how the application queries a backend RAG service to provide users with well-grounded, source-cited responses when they ask \"what do I do about this?\"\r\n\r\nAttendees will walk away with a production-grade Flutter mobile AI architecture capable of robust offline operation and graceful degradation, backed by solid benchmark data to validate each architectural choice.",
+    "date": "2026-11-06 15:10 – 15:50",
+    "duration": "40 min",
+    "type": "Session",
+    "tags": "Advanced, Case Study",
+    "room": "fluttercon"
+  },
+  {
+    "conference_name": "FlutterCon Kenya 2026",
+    "talk_author": "Emmanuel Bonke",
+    "talk_title": "Shipping Faster with Shorebird: Production-Ready OTA Updates for Flutter Apps",
+    "full_abstract": "Keeping mobile apps fresh in production is no small feat, especially when you need to iterate fast and the app stores review queues, approval delays, and multi-day waits can't keep up. We've all been there.\r\n\r\nIn this session, I’ll walk you through how my team at BasiGo tackled this challenge by integrating Shorebird, an open-source tool that brings over-the-air (OTA) updates to Flutter apps. With Shorebird, we’re able to push critical fixes and small improvements directly to users without waiting on app store approvals or breaking our CI/CD flow.\r\n\r\nWe’ll cover:\r\n 1). What Shorebird is and how it works under the hood\r\n 2). How to integrate it into a production Flutter app with minimal friction.\r\n 3). How we use it alongside Codemagic for tagging, versioning, and automated rollouts.\r\n 4). Lessons learned from deploying OTA updates in a live environment.\r\n 5). Why OTA isn’t just a dev-time win, but a product win too.\r\n\r\nWhether you're a solo dev, scaling a startup, or just tired of staring at Play Console submission statuses, this session will help you ship smarter, faster, and with more confidence.",
+    "date": "2026-11-06 16:00 – 16:40",
+    "duration": "40 min",
+    "type": "Session",
+    "tags": "Intermediate, Perfomance",
+    "room": "fluttercon"
+  },
+  {
+    "conference_name": "FlutterCon Kenya 2026",
+    "talk_author": "Melkzedek Choti",
+    "talk_title": "Going Native in Dart: Direct Native Interop with JNIgen & FFIgen",
+    "full_abstract": "Ever needed a native feature in your Flutter app, only to realize you don't know Kotlin or Swift? You head to pub.dev hoping someone's already solved it but the package that's out there doesn't quite do what you need.\r\n\r\nThe good news: you don't need to leave Dart to fix this.\r\n\r\nThis talk explores direct native interop in Flutter using JNIgen and FFIgen - tools that let you call native Android and iOS APIs straight from Dart, skipping the boilerplate of method channels and hand-written native code entirely. Attendees will leave with a practical understanding of when to reach for JNIgen vs FFIgen, how the code generation actually works under the hood, and how to wire up a real native call end to end.\r\n\r\nKey takeaways:\r\n\r\n- Why method channels aren't always the right tool, and when native interop makes more sense\r\n- How JNIgen and FFIgen generate Dart bindings from native APIs\r\n- A live/walkthrough example of consuming a native Android or iOS API directly from Dart",
+    "date": "2026-11-06 16:50 – 17:30",
+    "duration": "40 min",
+    "type": "Session",
+    "tags": "Intermediate, Other",
+    "room": "fluttercon"
+  }
+]
