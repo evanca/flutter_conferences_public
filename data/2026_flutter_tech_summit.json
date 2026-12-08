@@ -1,0 +1,189 @@
+[
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "Łukasz Kosman, LeanCode",
+    "talk_title": "Introduction to Flutter Tech Summit",
+    "full_abstract": "Introduction to Flutter Tech Summit",
+    "date": "2026-06-09 09:30 – 09:40",
+    "duration": "10 min",
+    "type": "Keynote",
+    "tags": "Enterprise, Flutter",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "Albert Wolszon, LeanCode",
+    "talk_title": "Lightning Talk: State of Design Systems in Flutter 2026",
+    "full_abstract": "Lightning Talk: State of Design Systems in Flutter 2026",
+    "date": "2026-06-09 09:40 – 09:50",
+    "duration": "10 min",
+    "type": "Lightning talk",
+    "tags": "Enterprise, Flutter",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "Lucas Josefiak, Widgetbook; Anton Borries, 1KOMMA5°",
+    "talk_title": "How 1KOMMA5º Builds a Custom Design System for Developers and Agents with Widgetbook",
+    "full_abstract": "Zero visual bugs. 20% time saved. 120,000+ households powered by clean energy. That’s what 1KOMMA5°’s Flutter design system \"Harmonized\" delivers. Using Widgetbook, developers mirror Figma in Flutter, catalog every component, make design review part of every PR, and turn coding agents into production-quality UI builders.",
+    "date": "2026-06-09 09:50 – 10:10",
+    "duration": "20 min",
+    "type": "Talk",
+    "tags": "Enterprise, Flutter",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "Rafał Charłampowicz, Credit Agricole; Ariel Strawczyński, Credit Agricole; Artur Wiśniewski, LeanCode",
+    "talk_title": "Error 404: Barriers Not Found. Scaling WCAG in Digital Banking",
+    "full_abstract": "WCAG at scale. How do you fix a flying plane? Experts from Credit Agricole Bank Polska & LeanCode share the macro-evolution of a live banking app. See how they adapted a massive app ecosystem to WCAG rigor. No starting from scratch. From precise refactoring with Flutter to a unified, barrier-free product.",
+    "date": "2026-06-09 10:10 – 10:30",
+    "duration": "20 min",
+    "type": "Talk",
+    "tags": "Enterprise, Flutter",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "Sebastian Konowrocki, LeanCode",
+    "talk_title": "Lightning Talk: Introducing Flutter Go",
+    "full_abstract": "How fast can your team turn a Flutter idea into feedback on a real device? Flutter Go by LeanCode makes app previews instantly shareable through a simple QR-code flow, helping developers, designers, QA, and stakeholders review working prototypes sooner and make decisions faster.",
+    "date": "2026-06-09 10:30 – 10:40",
+    "duration": "10 min",
+    "type": "Lightning talk",
+    "tags": "Enterprise, Flutter",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "LeanCode / Flutter Tech Summit",
+    "talk_title": "Design Systems in Flutter the Agentic Era",
+    "full_abstract": "Design Systems in Flutter the Agentic Era",
+    "date": "2026-06-09 10:40 – 11:10",
+    "duration": "30 min",
+    "type": "Panel Discussion",
+    "tags": "Enterprise, Flutter, AI",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "João Menezes, Nubank; Julivan Santos, Nubank",
+    "talk_title": "Design Governance as Code: Shipping Native-Quality Flutter in Minutes with Server-Driven UI and AI",
+    "full_abstract": "Nubank’s app is built with Flutter, but most of what customers see is assembled on the server. Their backend-driven content platform streams screen definitions to the client, where they’re rendered as native-quality Flutter — cutting our dependency on app store release trains and enabling fast experimentation.\n\nThe Nubank Design System (NuDS) encodes not just components, but patterns, templates, and app behaviors as code, orchestrated by our Common Spaces Platform to keep UX/UI consistent across markets. In this talk, we’ll show how NuDS + server-driven UI + AI-powered tools let designers and engineers co-create, generate code and tests, and even land UI fixes through AI-authored PRs.",
+    "date": "2026-06-09 11:40 – 12:00",
+    "duration": "20 min",
+    "type": "Talk",
+    "tags": "Enterprise, Flutter, AI",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "Mateusz Wojtczak, LeanCode",
+    "talk_title": "Lightning Talk: Clicking Through Your App with Marionette MCP",
+    "full_abstract": "What if AI agents could become active participants in your Flutter workflow instead of just being code assistants? Marionette MCP by LeanCode enables that — allowing tools like Claude or Cursor to interact directly with running Flutter apps through UI inspection, interaction, screenshots, and automated validation, helping close the AI development loop.",
+    "date": "2026-06-09 12:00 – 12:10",
+    "duration": "10 min",
+    "type": "Lightning talk",
+    "tags": "Enterprise, Flutter, AI",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "Piotr Pawlicha, Credit Agricole; Mateusz Wojtczak, LeanCode",
+    "talk_title": "From Copilot to GenUI Experiments: AI-Assisted Mobile Development in Banking",
+    "full_abstract": "Adopting AI in a Polish bank is a journey, not a switch you flip. First, you need Copilot — and getting security approval is harder than the demos suggest. Then you teach it your domain: rules, workflows, MCP servers. Only then can you start playing with GenUI. We share what worked at Credit Agricole Bank Polska, and end with a live demo on the Credit Agricole design system.",
+    "date": "2026-06-09 12:10 – 12:30",
+    "duration": "20 min",
+    "type": "Talk",
+    "tags": "Enterprise, Flutter, AI",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "Jakub Fijałkowski, LeanCode",
+    "talk_title": "Lightning Talk: Introducing Flutter SDK for SAP",
+    "full_abstract": "SAP powers the core processes of most enterprises, but its standard workflows rarely fit how teams actually work. Custom apps adapt SAP to specific business needs, yet building them has traditionally been slow and complex. This talk introduces the Flutter SDK for SAP, bringing SAP integration to Flutter and making enterprise apps faster to build, easier to maintain, and far more user-friendly.",
+    "date": "2026-06-09 12:30 – 12:40",
+    "duration": "10 min",
+    "type": "Lightning talk",
+    "tags": "Enterprise, Flutter",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "LeanCode / Flutter Tech Summit",
+    "talk_title": "AI Is Working. So Why Does It Feel Like It’s Not?",
+    "full_abstract": "AI Is Working. So Why Does It Feel Like It’s Not?",
+    "date": "2026-06-09 12:40 – 13:10",
+    "duration": "30 min",
+    "type": "Panel Discussion",
+    "tags": "Enterprise, Flutter, AI",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "Michael Thomsen, Google",
+    "talk_title": "Fireside Chat: The Future of Flutter + Live Q&A",
+    "full_abstract": "Fireside Chat: The Future of Flutter + Live Q&A",
+    "date": "2026-06-09 14:10 – 14:50",
+    "duration": "40 min",
+    "type": "Fireside Chat",
+    "tags": "Enterprise, Flutter",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "Marcin Chudy, LeanCode",
+    "talk_title": "Lightning Talk: Add-to-App in 2026",
+    "full_abstract": "Flutter's add-to-app story has come a long way - from a fragile path most teams avoided, to a viable strategy for shipping new features inside large, established native apps. In this talk, Marcin shares what we've learned from integrating a Flutter module into a native production banking app serving nearly 90 Polish cooperative banks.\n\nHe will walk you through how add-to-app has evolved, where the real friction still lives in 2026, and when going with add-to-app is the right strategy.",
+    "date": "2026-06-09 14:50 – 15:00",
+    "duration": "10 min",
+    "type": "Lightning talk",
+    "tags": "Enterprise, Flutter",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "Robert Odrowąż-Sypniewski, LeanCode",
+    "talk_title": "Lightning Talk: Accelerating Marketing with Server-Driven UI",
+    "full_abstract": "Waiting days for an app store approval just to change a marketing banner is a significant bottleneck. This issue is usually addressed by controlling the content from the backend. However, typical solutions either limit content flexibility or suffer from other trade-offs. This talk presents our simple and flexible solution for server-driven UI dedicated to marketing and A/B testing.",
+    "date": "2026-06-09 15:00 – 15:10",
+    "duration": "10 min",
+    "type": "Lightning talk",
+    "tags": "Enterprise, Flutter",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "Eduard Siewert, Sonova; Oskar Zając, LeanCode",
+    "talk_title": "Shipping the Sennheiser App with Confidence: The Role of Patrol E2E Testing",
+    "full_abstract": "Full end-to-end testing is possible for every Flutter app, even when physical hardware is involved. Sennheiser demonstrates this by simulating their products with robust fakes in CI. To scale test coverage, Patrol MCP allows AI agents to inspect the UI and author tests efficiently. A practical blueprint for accelerating release cycles and engineering velocity.",
+    "date": "2026-06-09 15:40 – 16:00",
+    "duration": "20 min",
+    "type": "Talk",
+    "tags": "Enterprise, Flutter, AI",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "Rafael Lisboa, Nubank",
+    "talk_title": "Lightning Talk: Feature Flags: Experimentation-First Releases in Nubank’s Flutter-powered App",
+    "full_abstract": "In this talk, a Senior Staff Software Engineer from Nubank walks you through how they wire feature flags from backend to Flutter, decide between experiments and rollouts, and use metrics to ramp up, pause, or roll back safely. You’ll leave with practical patterns to decouple deploy from release, structure flags so they don’t become unmanageable, and make every mobile release a measured experiment.",
+    "date": "2026-06-09 16:00 – 16:10",
+    "duration": "10 min",
+    "type": "Lightning talk",
+    "tags": "Enterprise, Flutter",
+    "room": "InterContinental Warsaw"
+  },
+  {
+    "conference_name": "Flutter Tech Summit 2026",
+    "talk_author": "LeanCode / Flutter Tech Summit",
+    "talk_title": "Approaches to E2E Testing",
+    "full_abstract": "Approaches to E2E Testing",
+    "date": "2026-06-09 16:10 – 16:40",
+    "duration": "30 min",
+    "type": "Panel Discussion",
+    "tags": "Enterprise, Flutter",
+    "room": "InterContinental Warsaw"
+  }
+]
